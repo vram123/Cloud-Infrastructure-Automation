@@ -1,0 +1,16 @@
+# Example values - copy to terraform.tfvars and edit
+
+aws_region       = "us-west-2"
+project_name     = "cloud-infra-automation-lab"
+instance_type    = "t3.micro"
+
+# IMPORTANT: Create an EC2 key pair in AWS console first, then set its name here
+key_name         = "YOUR_KEYPAIR_NAME"
+
+# BEST PRACTICE: set to your IP/32 (example below)
+allowed_ssh_cidr = "0.0.0.0/0"
+
+tags = {
+  Owner = "Vram"
+  Env   = "dev"
+}
